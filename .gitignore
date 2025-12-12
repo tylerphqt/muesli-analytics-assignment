@@ -1,0 +1,39 @@
+# Tableau files (too large for GitHub, use Tableau Public instead)
+*.twb
+*.twbx
+*.hyper
+*.tde
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files that shouldn't be committed (if containing sensitive info)
+# *.csv  # Uncomment if data is sensitive
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
